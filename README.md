@@ -42,7 +42,7 @@ flowchart LR
 | popularity | INT | Spotify popularity score, 0 to 100 |
 | duration_minutes | FLOAT | Track length in minutes |
 
-Source: Spotify Web API, for 9 tracks from a list of URLs ([spotify_tracks.txt](3_data/spotify_tracks.txt)), covering artists including The Killers, Muse, Taylor Swift, Ed Sheeran and The Police.
+Source: Spotify Web API, for 9 tracks from a list of URLs ([Spotify_tracks.txt](3_data/Spotify_tracks.txt)), covering artists including The Killers, Muse, Taylor Swift, Ed Sheeran and The Police.
 
 ## Key insights
 
@@ -58,8 +58,8 @@ PASTE A SCREENSHOT OF THE QUERY RESULTS HERE
 ## Files
 
 - **Python pipeline:** [spotify_api_to_mysql.ipynb](1_python/spotify_api_to_mysql.ipynb)
-- **SQL setup and analysis:** [spotify_analysis.sql](2_sql/spotify_analysis.sql)
-- **Track list:** [spotify_tracks.txt](3_data/spotify_tracks.txt)
+- **SQL setup and analysis:** [Spotify_analytics.sql](2_sql/Spotify_analytics.sql)
+- **Track list:** [Spotify_tracks.txt](3_data/Spotify_tracks.txt)
 
 ## What I'd improve next
 
